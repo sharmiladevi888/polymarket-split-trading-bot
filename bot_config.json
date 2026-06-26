@@ -1,0 +1,1 @@
+{"stake": 1.0, "time_filter": false, "strategy": "split_forced", "single_min_move": 0.05, "single_entry_at": 30, "deposit_balance": 1000.0, "risk_pct": 10.0, "compounding": true, "pyth_pro_key": "9gVypZ8Mzmh5BjmeHXWzrFvuHgKcAxwFpjYx7yV2YTYF"}
